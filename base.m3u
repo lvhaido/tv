@@ -1,6 +1,6 @@
 ﻿#2026年12月14日版本更新
 
-#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e1.xml.gz"
+#EXTM3U x-tvg-url="http://epg.51zmt.top:8000/e.xml"
 
 # ---------- 央视 ----------
 #EXTINF:-1 tvg-id="1" tvg-name="CCTV1" tvg-logo="http://epg.51zmt.top:8000/tb1/CCTV/CCTV1.png" group-title="央视",CCTV-1综合[高清]
