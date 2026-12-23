@@ -1,10 +1,5 @@
 [
   {
-    "name": "ViuTV (1080i)",
-    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
-    "group": "其他香港"
-  },
-  {
     "name": "HOY Infotainment (1080p) [Geo-blocked]",
     "url": "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
     "group": "其他香港"
@@ -15,13 +10,18 @@
     "group": "其他香港"
   },
   {
-    "name": "TVBS-Asia (1080p)",
-    "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
-    "group": "无线TVB"
+    "name": "ViuTV (1080i)",
+    "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+    "group": "其他香港"
   },
   {
     "name": "TVBS News [Geo-blocked]",
     "url": "http://seb.sason.top/sc/tvbsxw_fhd.m3u8",
+    "group": "无线TVB"
+  },
+  {
+    "name": "TVBS-Asia (1080p)",
+    "url": "http://38.64.72.148/hls/modn/list/4005/playlist.m3u8",
     "group": "无线TVB"
   },
   {
