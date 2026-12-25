@@ -1,5 +1,20 @@
 [
   {
+    "name": "HOY 76",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76",
+    "group": "其他香港"
+  },
+  {
+    "name": "HOY 77",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77",
+    "group": "其他香港"
+  },
+  {
+    "name": "HOY 78",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78",
+    "group": "其他香港"
+  },
+  {
     "name": "HOY Infotainment (1080p) [Geo-blocked]",
     "url": "https://hoytv-live-stream.hoy.tv/ch78/index.m3u8",
     "group": "其他香港"
@@ -12,6 +27,16 @@
   {
     "name": "ViuTV (1080i)",
     "url": "http://php.jdshipin.com/TVOD/iptv.php?id=viutv",
+    "group": "其他香港"
+  },
+  {
+    "name": "ViuTVsix",
+    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
+    "group": "其他香港"
+  },
+  {
+    "name": "ViuTVsix",
+    "url": "http://110.235.82.60:8001/bysid/96",
     "group": "其他香港"
   },
   {
@@ -518,11 +543,6 @@
     "name": "东森洋片",
     "url": "https://hls-gateway.vpstv.net/streams/476997.m3u8",
     "group": "台湾台"
-  },
-  {
-    "name": "ViuTVsix",
-    "url": "http://110.235.82.60:8001/bysid/96",
-    "group": "其他香港"
   },
   {
     "name": "有线新闻",
