@@ -1,17 +1,17 @@
 [
   {
     "name": "HOY 76",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy76",
     "group": "其他香港"
   },
   {
     "name": "HOY 77",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy77",
     "group": "其他香港"
   },
   {
     "name": "HOY 78",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Ahoy78",
     "group": "其他香港"
   },
   {
@@ -31,7 +31,7 @@
   },
   {
     "name": "ViuTVsix",
-    "url": "http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6",
+    "url": "http://70.39.201.210/gatt?id=gat%3A%3Aviutv6",
     "group": "其他香港"
   },
   {
