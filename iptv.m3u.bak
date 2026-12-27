@@ -341,12 +341,6 @@ http://192.168.1.1:8012/rtp/239.3.1.196:9012
 http://r.jdshipin.com/ndGgS
 
 # ---------- 其他香港 ----------
-#EXTINF:-1 group-title="其他香港",HOY 76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
-#EXTINF:-1 group-title="其他香港",HOY 77
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
-#EXTINF:-1 group-title="其他香港",HOY 78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 #EXTINF:-1 group-title="其他香港",ViuTV (1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 group-title="其他香港",ViuTVsix
