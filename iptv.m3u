@@ -387,8 +387,6 @@ http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
 #EXTINF:-1 group-title="无线TVB",TVBS新闻
 http://61.221.215.25:8800/hls/9/index.m3u8
-#EXTINF:-1 group-title="无线TVB",TVB无线新闻台
-https://nothingbe.serv00.net/tvb.php?id=C&type=hd$1920x1080
 
 # ---------- 有线/now ----------
 #EXTINF:-1 group-title="有线/now",有线新闻
